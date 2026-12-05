@@ -26,3 +26,12 @@ An **Enterprise Message Bus (EMB)** is a shared communication infrastructure tha
 
 ## Conclusion
 Messaging queues help develop scalable, reliable, and loosely coupled applications, while an enterprise message bus simplifies communication across an organization's systems.
+
+## References
+1.  RabbitMQ, *Tutorials*. https://www.rabbitmq.com/tutorials
+2.  Apache Kafka, *Introduction and Documentation*.
+    https://kafka.apache.org/documentation/
+3.  Amazon Web Services, *Amazon Simple Queue Service Documentation*.
+    https://docs.aws.amazon.com/sqs/
+4.  Microsoft Learn, *Introduction to the BizTalk ESB Toolkit*.
+    https://learn.microsoft.com/en-us/biztalk/esb-toolkit/introduction-to-the-biztalk-esb-toolkit
