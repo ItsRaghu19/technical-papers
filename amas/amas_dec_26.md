@@ -1,4 +1,4 @@
-# Django and Python – Questions and Answers
+# dec 26 AMAS Questions and Answers
 
 ## 1. What are the `path()` and `include()` functions in Django?
 
