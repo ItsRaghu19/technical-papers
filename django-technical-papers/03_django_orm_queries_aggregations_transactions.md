@@ -468,7 +468,7 @@ with transaction.atomic():
 
 The callback is run after the transaction successfully commits. If the transaction rolls back, the callback is not run.
 
-## 9. References
+## 9. References:
 
 - [Django 4.0 QuerySets](https://docs.djangoproject.com/en/4.0/ref/models/querysets/)
 - [Django 4.0 aggregation](https://docs.djangoproject.com/en/4.0/topics/db/aggregation/)

@@ -261,7 +261,7 @@ match = Match(2024)
 
 In a Django application, `models.py` is a module and `Match` is a model class defined inside it.
 
-## 7. References
+## 7. References:
 
 - [Django 4.0 model field reference](https://docs.djangoproject.com/en/4.0/ref/models/fields/)
 - [Django 4.0 validators reference](https://docs.djangoproject.com/en/4.0/ref/validators/)

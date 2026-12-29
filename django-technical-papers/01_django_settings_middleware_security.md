@@ -255,7 +255,6 @@ URL -> View -> Model / Database
 
 WSGI is the interface standard; it is not itself a web server. It is traditionally used for synchronous Python web applications. ASGI is a newer interface that supports asynchronous application patterns and protocols such as WebSockets.
 
-
 ## 7. References
 
 - [Django 4.0 settings](https://docs.djangoproject.com/en/4.0/ref/settings/)
